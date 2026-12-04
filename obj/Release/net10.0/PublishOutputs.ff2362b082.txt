@@ -1,0 +1,5 @@
+C:\Users\DELL\Desktop\Codes\dore_C#\FinalProject\bin\Release\net10.0\publish\FinalProject.exe
+C:\Users\DELL\Desktop\Codes\dore_C#\FinalProject\bin\Release\net10.0\publish\FinalProject.dll
+C:\Users\DELL\Desktop\Codes\dore_C#\FinalProject\bin\Release\net10.0\publish\FinalProject.deps.json
+C:\Users\DELL\Desktop\Codes\dore_C#\FinalProject\bin\Release\net10.0\publish\FinalProject.runtimeconfig.json
+C:\Users\DELL\Desktop\Codes\dore_C#\FinalProject\bin\Release\net10.0\publish\FinalProject.pdb
